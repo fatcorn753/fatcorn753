@@ -1,7 +1,7 @@
 # fatcorn753
 
 学生です。自分や友達が日常で困ったことを、小さなツールにして解決しています。
-Chrome 拡張・VS Code 拡張・Android アプリ・Discord Bot を中心に作っています。
+ブラウザで動く学習サイト、AI コーディングの道具、Chrome / VS Code 拡張、Android アプリ、Discord Bot を作っています。
 
 ## 公開中
 
@@ -9,9 +9,20 @@ Chrome 拡張・VS Code 拡張・Android アプリ・Discord Bot を中心に作
 |---|---|---|
 | [Bilingual Caption Overlay for YouTube](https://github.com/fatcorn753/youtube-bilingual-caption-overlay) | YouTube の字幕を最前面の小窓に 1 行 1 文で表示し、端末内で日本語訳を付ける Chrome 拡張 | [Chrome ウェブストア](https://chromewebstore.google.com/detail/bilingual-caption-overlay/fbkiogggnhmaadaphohfnafjncbainfc)<br>![Chrome Web Store version](https://img.shields.io/chrome-web-store/v/fbkiogggnhmaadaphohfnafjncbainfc?label=version&style=flat-square) |
 | [Image List View](https://github.com/fatcorn753/image-list-view) | 選んだ画像を 1 つのタブに並べて見比べる VS Code 拡張 | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=fatcorn753.image-list-view)<br>![VS Code Marketplace version](https://vsmarketplacebadges.dev/version-short/fatcorn753.image-list-view.svg) |
+| [C のみち](https://github.com/fatcorn753/c-michi) | 1 行ずつ実行してメモリの中を図で見ながら学ぶ C 言語の練習サイト(自作インタプリタ) | [使う](https://fatcorn753.github.io/c-michi/) |
+| [Python のみち](https://github.com/fatcorn753/py-michi) | 名前とオブジェクトの関係を図で見ながら学ぶ Python の練習サイト(Pyodide) | [使う](https://fatcorn753.github.io/py-michi/) |
+| [シェルのみち](https://github.com/fatcorn753/sh-michi) | ファイルの木を見ながら Linux コマンドを学ぶ練習サイト(ブラウザ内の自作シェル) | [使う](https://fatcorn753.github.io/sh-michi/) |
+| [はなせる](https://github.com/fatcorn753/hanaseru) | 会話への怖さを小さな行動実験でほどいていく練習アプリ(PWA・端末内保存) | [使う](https://fatcorn753.github.io/hanaseru/) |
 | [残像ランナー](https://github.com/fatcorn753/zanzo-runner) | ブラウザで遊べる 2D アクションゲーム | [遊ぶ](https://fatcorn753.github.io/zanzo-runner/) |
 
 ## 作ったもの
+
+**AI コーディングの道具**
+
+- [tokenguard](https://github.com/fatcorn753/tokenguard) — Claude Code のトークン消費を自分の会話ログで測り、文脈の上限・引き継ぎ・画像の縮小などで抑える道具一式
+- [delegate](https://github.com/fatcorn753/delegate) — 作業の一部を agy / GitHub Copilot CLI へ委任するラッパー。秘匿ファイルを委任先ごとに隠し、費用を記録する
+- [fatcorn753-design](https://github.com/fatcorn753/fatcorn753-design) — Claude Code が画面を作るときに読み込む個人用デザインシステム(Agent Skill)。姉妹版に [popcorn](https://github.com/fatcorn753/fatcorn753-design-popcorn)
+- [independent-review](https://github.com/fatcorn753/independent-review) — レポートとコードを独立したエージェントに採点させる Claude Code プラグイン
 
 **ブラウザ・エディタ拡張**
 
@@ -34,7 +45,6 @@ Chrome 拡張・VS Code 拡張・Android アプリ・Discord Bot を中心に作
 
 - [easyscrape](https://github.com/fatcorn753/easyscrape) — ページ上で要素を選ぶだけで、CSV / JSON に取り出せるスクレイピングツール
 - [tsugakuro-risk-score](https://github.com/fatcorn753/tsugakuro-risk-score) — 市川市の通学路の危険区間をスコア化(CODIHA 2026 参加作品)
-- [independent-review](https://github.com/fatcorn753/independent-review) — レポートとコードを独立したエージェントに採点させる Claude Code プラグイン
 - [github-profile-badge](https://github.com/fatcorn753/github-profile-badge) — 依存なしで動く、プロフィール用の SVG バッジ集(下のバッジもこれ)
 
 ## 使っている技術
