@@ -13,6 +13,8 @@
 | [シェルのみち](https://github.com/fatcorn753/sh-michi) | ファイルの木を見ながら Linux コマンドを学ぶ練習サイト(ブラウザ内の自作シェル) | [使う](https://fatcorn753.github.io/sh-michi/) |
 | [はなせる](https://github.com/fatcorn753/hanaseru) | 会話への怖さを小さな行動実験でほどいていく練習アプリ(PWA・端末内保存) | [使う](https://fatcorn753.github.io/hanaseru/) |
 | [残像ランナー](https://github.com/fatcorn753/zanzo-runner) | ブラウザで遊べる 2D アクションゲーム | [遊ぶ](https://fatcorn753.github.io/zanzo-runner/) |
+| [波紋プレーヤー](https://github.com/fatcorn753/ripple-player) | ローカルの音楽に合わせて、中央の CD から波紋が広がる水面の音楽プレーヤー(WebGL2) | [使う](https://fatcorn753.github.io/ripple-player/) |
+| [ミームずかん](https://github.com/fatcorn753/meme-news) | 日本のネットミームを毎日自動でまとめるサイト | [見る](https://fatcorn753.github.io/meme-news/) |
 
 ## 作ったもの
 
@@ -22,29 +24,40 @@
 - [delegate](https://github.com/fatcorn753/delegate) — 作業の一部を agy / GitHub Copilot CLI へ委任するラッパー。秘匿ファイルを委任先ごとに隠し、費用を記録する
 - [fatcorn753-design](https://github.com/fatcorn753/fatcorn753-design) — Claude Code が画面を作るときに読み込む個人用デザインシステム(Agent Skill)。姉妹版に [popcorn](https://github.com/fatcorn753/fatcorn753-design-popcorn)
 - [independent-review](https://github.com/fatcorn753/independent-review) — レポートとコードを独立したエージェントに採点させる Claude Code プラグイン
+- [claude-room](https://github.com/fatcorn753/claude-room) — Claude Code の複数セッション・サブエージェントの状況を、部屋の中の Claude くんで見るローカル画面
 
 **ブラウザ・エディタ拡張**
 
 - [tex-sync-view](https://github.com/fatcorn753/tex-sync-view) — TeX と PDF のスクロールを双方向に連動させる VS Code 拡張
 - [random-youtube](https://github.com/fatcorn753/random-youtube) — 人気動画をランダムに流し続け、YouTube をテレビのように見る Chrome 拡張
 - [dot_cursor](https://github.com/fatcorn753/dot_cursor) — カーソルをドットにし、追いかけるドットも付けられる Chrome 拡張
+- [text-swap](https://github.com/fatcorn753/text-swap) — Cmd+ドラッグで、入力欄の 2 つの範囲を入れ替える Chrome 拡張
 
 **Discord Bot(Python)**
 
 - [discord-casino-bot](https://github.com/fatcorn753/discord-casino-bot) — 仮想通貨「ペリカ」で遊ぶ友達向けのカジノ Bot。自宅サーバーで常駐運用中
 - [discord-management-bot](https://github.com/fatcorn753/discord-management-bot) — 日本語のサーバー管理 Bot(処罰・認証・チケット・予約投稿・バックアップ)
+- [discord-fileshare-bot](https://github.com/fatcorn753/discord-fileshare-bot) — 仲間内で使うファイル共有 Bot。Tailscale Funnel で自宅サーバーから公開
+- [mesugaki-bot](https://github.com/fatcorn753/mesugaki-bot) — 指定したチャンネルでの発言に、ときどきメンションしてからかってくる Bot
 
 **Android(Kotlin)**
 
 - [tabiato](https://github.com/fatcorn753/tabiato) — 歩いた場所を地図のマス目として塗りつぶしていく足跡記録アプリ
 - [detox-app](https://github.com/fatcorn753/detox-app) — 許可したアプリだけを、決まった時間だけ使える状態にするアプリ
 - [workout-app](https://github.com/fatcorn753/workout-app) — カメラで腕立て伏せの回数を自動で数える記録アプリ
+- [screenon](https://github.com/fatcorn753/screenon) — 指定した時間だけ画面を消灯させない、シンプルなユーティリティ
+- [topicmemo](https://github.com/fatcorn753/topicmemo) — ウィジェットとして置ける、シンプルなメモアプリ
+- [goodsleep](https://github.com/fatcorn753/goodsleep) — 睡眠の記録・アラーム・振り返りをまとめたアプリ
+- [anata-to-shuukai](https://github.com/fatcorn753/anata-to-shuukai) — ウェーブを進めて敵を倒し、周回して強くなっていく放置系バトルゲーム
+- [AppReinstaller](https://github.com/fatcorn753/AppReinstaller) — 指定したアプリのアンインストール→インストールを自動で連鎖実行するアプリ
+- [soarly](https://github.com/fatcorn753/soarly) — グライダーで空を飛ぶゲーム
 
 **その他**
 
 - [easyscrape](https://github.com/fatcorn753/easyscrape) — ページ上で要素を選ぶだけで、CSV / JSON に取り出せるスクレイピングツール
 - [tsugakuro-risk-score](https://github.com/fatcorn753/tsugakuro-risk-score) — 市川市の通学路の危険区間をスコア化(CODIHA 2026 参加作品)
 - [github-profile-badge](https://github.com/fatcorn753/github-profile-badge) — 依存なしで動く、プロフィール用の SVG バッジ集(下のバッジもこれ)
+- [ScreenWeather](https://github.com/fatcorn753/ScreenWeather) — 画面全体に雨や雪を降らせる macOS アプリ。マウスの傘やウィンドウとの干渉、小さな街もある
 
 ## 使っている技術
 
